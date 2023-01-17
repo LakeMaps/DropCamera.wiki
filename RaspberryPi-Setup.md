@@ -1,0 +1,1 @@
+Instructions for setting up a fresh RaspberryPi to be used as a drop camera.
